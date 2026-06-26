@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+app:
+  tax-rules:
+    # Path to the external JSON config file.
+    # Resolved from the current working directory when the app is launched.
+    # Override via env var: APP_TAXRULES_FILE=<path>
+    file: config/tax-rules.json
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
